@@ -1,0 +1,7 @@
+{
+  "name": "VectorCraft AI",
+  "description": "Describe an object or upload a reference to render as high-quality vector art.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
